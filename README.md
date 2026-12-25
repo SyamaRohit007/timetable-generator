@@ -2,7 +2,7 @@
 
 A command-line tool, written in Python, that builds a weekly study timetable by fitting a student's study targets around their fixed commitments.
 
-**Status:** planning. No code yet.
+**Status:** planning. Git practice done.
 
 ## Who it's for
 
